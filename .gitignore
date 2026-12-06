@@ -17,6 +17,10 @@ expo-env.d.ts
 *.p12
 *.key
 *.mobileprovision
+.agents
+.claude
+.eas
+.vscode
 
 # Metro
 .metro-health-check*
