@@ -45,3 +45,12 @@ example
 # generated native folders
 /ios
 /android
+
+# Explicitly track specific editor/agent directories
+!.agents/
+.agents/*
+!.agents/skills/
+.agents/skills/*
+!.agents/skills/mobile-app-ui-design/
+!.claude/
+!.vscode/
